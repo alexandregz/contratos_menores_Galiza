@@ -1,0 +1,9 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+maxUploadSize = 200
+
+[runner]
+magicEnabled = false  # Desactiva a conversión automática de variables en pantalla (aumenta velocidade de execución)
+fastReruns = true      # Acelera a interacción nos controis numéricos e selectbox
